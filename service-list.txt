@@ -1,0 +1,7 @@
+i27helpdesk-ui
+auth-service
+comment-service
+ticket-service
+attachment-service
+gateway-service
+dataupload-service
