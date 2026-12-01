@@ -1,7 +1,8 @@
-i27helpdesk-ui
-auth-service
-comment-service
-ticket-service
+i27helpdesk-ui        8080
+auth-service          3000
+comment-service      
+ticket-service        8000
 attachment-service
 gateway-service
 dataupload-service
+notification-service
