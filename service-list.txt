@@ -7,4 +7,4 @@ ticket-service        8082   java
 attachment-service    8083   python
 gateway-service       8084   python
 dataupload-service
-notification-service
+notification-service modified
